@@ -15,6 +15,7 @@ img{max-width:100%;display:block;height:auto}
 .soft{color:var(--soft)}
 nav{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding:14px max(5vw,20px,calc(50vw - 590px))}
 nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:first-child{font-weight:800;font-size:22px;letter-spacing:-.02em;margin-right:auto}
+.logo{height:28px;width:auto}
 .hero{position:relative;padding-top:clamp(20px,3vw,44px);padding-bottom:0}
 .hero .in{display:grid;gap:22px}.hero h1{max-width:13ch}
 .top{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:min(780px,92vh)}
@@ -41,3 +42,4 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px}
 footer{font-size:15px;padding:28px max(5vw,20px);border-top:1px solid var(--line)}footer .in{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
 @media(max-width:760px){.two,.rows>div{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.shots img:first-child{display:none}nav{gap:0 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:560px){nav{gap:0 14px;font-size:16px}nav a:first-child{flex-basis:100%;margin-right:0}}
